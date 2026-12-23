@@ -1,0 +1,3 @@
+TC18 mutant TC05 exit=1
+FAIL TC05 line 86: read(r, buf, 1) == 1 && buf[0] == 'x' (errno=110)
+FAIL TC05 line 108: waitpid(pid, &status, 0) == pid && WIFEXITED(status) && WEXITSTATUS(status) == 0 (errno=0)

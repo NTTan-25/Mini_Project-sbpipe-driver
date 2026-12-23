@@ -1,0 +1,40 @@
+guest 7.0.0-42-generic, CPUs=4
+PASS TC01
+PASS TC02
+PASS TC03
+PASS TC04
+PASS TC05
+PASS TC06
+PASS TC07
+PASS TC08
+PASS TC09
+PASS TC10
+PASS TC11
+PASS TC12
+PASS TC13
+PASS TC14
+rmmod: can't unload module 'sbpipe': Resource temporarily unavailable
+PASS TC15
+PASS TC16
+4 writers + 4 readers, 60s: 3652611 records, 233767104 bytes
+PASS TC17
+TC18 mutant TC05 exit=1
+FAIL TC05 line 86: read(r, buf, 1) == 1 && buf[0] == 'x' (errno=110)
+FAIL TC05 line 108: waitpid(pid, &status, 0) == pid && WIFEXITED(status) && WEXITSTATUS(status) == 0 (errno=0)
+PASS TC18 (TC05 normal=0 mutant=1 restored=0)
+[   65.132680] sbpipe: invalid capacity=0 (minimum 64 bytes)
+[   65.175066] sbpipe: invalid capacity=0 (minimum 64 bytes)
+insmod: can't insert './driver/sbpipe.ko': Invalid argument
+[   65.225924] sbpipe: invalid capacity=63 (minimum 64 bytes)
+[   65.268097] sbpipe: invalid capacity=63 (minimum 64 bytes)
+insmod: can't insert './driver/sbpipe.ko': Invalid argument
+capacity=4096 OK
+capacity=64 OK
+capacity=65 OK
+capacity=127 OK
+capacity=4093 OK
+PASS TC19
+PASS TC20
+SUMMARY 20/20 PASS
+SBPIPE_SUITE_EXIT=0
+[   66.072257] reboot: Power down

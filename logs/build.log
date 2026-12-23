@@ -1,0 +1,18 @@
+make: Entering directory '/home/tan/Documents/ChatGPT/Mini_Project_ Device Driver Programming/driver'
+make[1]: Entering directory '/usr/src/linux-headers-7.0.0-42-generic'
+make[2]: Entering directory '/tmp/tmp.fXFySHaMZ7'
+  CC [M]  sbpipe.o
+  CC [M]  sbpipe_buggy.o
+  MODPOST Module.symvers
+  CC [M]  sbpipe.mod.o
+  CC [M]  .module-common.o
+  LD [M]  sbpipe.ko
+  BTF [M] sbpipe.ko
+Skipping BTF generation for sbpipe.ko due to unavailability of vmlinux
+  CC [M]  sbpipe_buggy.mod.o
+  LD [M]  sbpipe_buggy.ko
+  BTF [M] sbpipe_buggy.ko
+Skipping BTF generation for sbpipe_buggy.ko due to unavailability of vmlinux
+make[2]: Leaving directory '/tmp/tmp.fXFySHaMZ7'
+make[1]: Leaving directory '/usr/src/linux-headers-7.0.0-42-generic'
+make: Leaving directory '/home/tan/Documents/ChatGPT/Mini_Project_ Device Driver Programming/driver'
